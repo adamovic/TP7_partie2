@@ -1,0 +1,5 @@
+| Scénario             | Valeur finale correcte | Problèmes constatés                                 | Performances                       | Cohérence du fichier |
+| -------------------- | ---------------------- | --------------------------------------------------- | ---------------------------------- | -------------------- |
+| Sans synchronisation | ❌ Non                  | Écritures concurrentes, doublons, pertes de données | ⚡ Rapide                           | ❌ Incohérente        |
+| Avec synchronized    | ✅ Oui                  | Aucun                                               | 🐢 Plus lent (verrou global)       | ✅ Correcte           |
+| Avec ReentrantLock   | ✅ Oui                  | Aucun                                               | ⚡ Plus flexible, bonne performance | ✅ Correcte           |
